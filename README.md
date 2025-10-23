@@ -1,7 +1,12 @@
-# Taslak Site Projesi
-
-Bu proje GitHub ile bağlantı kurmak için oluşturulmuştur.
+# web.tasarimci
+Kodu Hayata Geçiren Mühendislik.
 
 ## Başlangıç
 
-Bu bir test projesidir.
+Bu bir web tasarım projesidir. HTML, CSS ve JavaScript kullanarak modern web siteleri geliştiriyoruz.
+
+## Dosyalar
+
+- `index.html` - Ana sayfa
+- `README.md` - Proje açıklaması
+- `.gitignore` - Git ignore dosyası
